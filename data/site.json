@@ -1,0 +1,97 @@
+{
+  "name": "Sarovar Elite",
+  "tagline": "stay. dine. celebrate",
+  "estdYear": "1989",
+  "estdLabel": "ESTD 1989",
+  "pureVegLabel": "100% Pure Vegetarian",
+  "address": "Kathiyawadi Restaurant, NH 48, Grid Rd, near Grid, opp. old Sarovar, Shastri Nagar, Shaileshnagar Society, Kabilpore, Navsari, Gujarat 396427",
+  "email": null,
+  "checkInTime": "12:00 PM",
+  "checkOutTime": "11:00 AM",
+  "parkingNote": "Spacious on-site front parking directly accessible from NH 48, Grid Rd.",
+  "phones": [
+    {
+      "id": "front-desk",
+      "label": "Front Desk & Bookings",
+      "display": "092745 88652",
+      "tel": "+919274588652",
+      "whatsappNumber": "919274588652",
+      "isPrimary": true
+    }
+  ],
+  "features": {
+    "enableWhatsAppEnquiry": true,
+    "showGoogleRating": true,
+    "showRoomPrices": true,
+    "showDiningPrices": true,
+    "showHallPrices": false,
+    "showLoaderOncePerSession": true
+  },
+  "googleRating": null,
+  "googleReviewCount": null,
+  "googleReviewUrl": null,
+  "googleProfileUrl": null,
+  "googleMapsUrl": "https://www.google.com/maps/place/Sarovar+Elite,+Kathiyawadi+Restaurant,+NH+48,+Grid+Rd,+near+Grid,+opp.+old+Sarovar,+Shastri+Nagar,+Shaileshnagar+Society,+Kabilpore,+Navsari,+Gujarat+396427/data=!4m2!3m1!1s0x3be0f7084c7979e5:0xb6618f2419a1478e!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI2LjM5LjQYACDXggMq2wEsOTQyNjc3MjcsOTQyOTIxOTUsOTQyOTk1MzIsMTAwNzk2NDk4LDEwMDc5Nzc2MSwxMDA3OTY1MzUsMTAwODQwMDQ1LDEwMDc5NDUwNiw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI3NTE2OCw5NDI3OTYxOSwxMDA4MjUwMjUsMTAwODIwMjM3LDEwMDgyMjQ5NCwxMDA4Mjc5NzUsMTAwODM4MzU5LDEyMTgxNjQ2MSwxMDA4NDU5MzRCAklO&skid=532241c6-9b38-46ab-8cc7-db314d8a0ec3",
+  "mapCoordinates": {
+    "lat": 20.9504,
+    "lng": 72.9367
+  },
+  "socials": [
+    { "platform": "instagram", "url": "https://www.instagram.com/sarovar__elite", "label": "@sarovar__elite" },
+    { "platform": "facebook", "url": null, "label": "Facebook" },
+    { "platform": "youtube", "url": null, "label": "YouTube" }
+  ],
+  "nearbyLocations": {
+    "sectionLabel": { "index": "10", "label": "Around Us" },
+    "heading": "Right on NH 48, Connected to Navsari",
+    "description": "Positioned directly along NH 48 at Grid Road, Kabilpore — effortless highway access for transit guests, wedding processions, business travellers, and coastal getaways.",
+    "locations": [
+      { "icon": "navigation", "value": "Direct", "label": "NH 48 Highway & Grid Rd", "highlight": true },
+      { "icon": "train", "value": "10 Min", "label": "Navsari Railway Station", "highlight": true },
+      { "icon": "wheat", "value": "15 Min", "label": "Navsari Agricultural Univ.", "highlight": true },
+      { "icon": "building", "value": "12 Min", "label": "Navsari City Centre", "highlight": true },
+      { "icon": "umbrella", "value": "30 Min", "label": "Dandi Memorial & Beach", "highlight": true },
+      { "icon": "plane", "value": "45 Min", "label": "Surat International Airport", "highlight": true }
+    ]
+  },
+  "loader": {
+    "eyebrow": "Navsari · Gujarat",
+    "words": ["SAROVAR", "ELITE"],
+    "estdStamp": "ESTD 1989",
+    "tagline": "stay. dine. celebrate"
+  },
+  "header": {
+    "whatsappCtaText": "Enquire on WhatsApp",
+    "whatsappModalTitle": "Enquire via WhatsApp",
+    "whatsappMessage": "Hello Sarovar Elite! I would like to enquire about rooms, dining, or banquet halls in Navsari.",
+    "mobileMenuTitle": "Navigation",
+    "homeAriaLabel": "Sarovar Elite — return to home page"
+  },
+  "footer": {
+    "description": "Hospitality rooted since 1989 on NH 48, Navsari — 26 thoughtfully finished guest rooms, 3 versatile celebration halls, and a 100% pure-vegetarian dining room.",
+    "quickLinksTitle": "Explore",
+    "contactTitle": "Visit & Call",
+    "enquiryTitle": "Direct Reservations",
+    "enquiryDescription": "Speak with our front desk directly or send an enquiry for rooms and banquet dates.",
+    "whatsappButtonText": "Chat on WhatsApp",
+    "whatsappModalTitle": "Message Sarovar Elite on WhatsApp",
+    "whatsappMessage": "Hello Sarovar Elite! I'd like to check room availability or banquet booking dates.",
+    "callFallbackText": "Call Front Desk",
+    "copyrightSuffix": "All rights reserved.",
+    "locationLabel": "Kabilpore · Navsari, Gujarat",
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "/privacy" },
+      { "label": "Terms & Conditions", "href": "/terms" }
+    ]
+  },
+  "floatingActions": {
+    "whatsappAriaLabel": "Enquire with Sarovar Elite on WhatsApp",
+    "whatsappMessage": "Hello Sarovar Elite! I have an enquiry regarding stays, dining, or events.",
+    "whatsappModalTitle": "Message Sarovar Elite",
+    "reviewAriaLabel": "Google rating and feedback",
+    "reviewTitle": "Share Your Experience",
+    "reviewDescription": "Visited Sarovar Elite for a stay, meal, or celebration? Leave a review on Google to help fellow travellers.",
+    "reviewButtonText": "Review on Google",
+    "reviewUnavailableText": "Google Review link coming soon"
+  }
+}

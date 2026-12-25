@@ -1,0 +1,519 @@
+{
+  "restaurantName": "Sarovar Elite Pure-Veg Dining",
+  "isPureVeg": true,
+  "pureVegLabel": "100% Pure Vegetarian",
+  "timings": "Freshly prepared daily · Lunch, Dinner & Highway Dining",
+  "customisableBadgeText": "Customisable",
+  "spotlights": [
+    {
+      "id": "spot-spread",
+      "title": "The Signature Pure-Veg Table",
+      "subtitle": "From paneer specialties and tandoori kulchas to Chinese starters and mocktails — cooked fresh to order.",
+      "badge": "Chef's Spread",
+      "categoryId": "main-course",
+      "image": "/images/dining/dining-signature-spread.webp",
+      "isPortrait": false
+    },
+    {
+      "id": "spot-paneer",
+      "title": "Special Sarovar Elite Paneer",
+      "subtitle": "Rich signature makhani gravy crowned with delicate paneer diamonds and crisp garden accompaniments.",
+      "badge": "House Signature · ₹390",
+      "categoryId": "main-course",
+      "image": "/images/dining/dish-paneer-signature.webp",
+      "isPortrait": false
+    },
+    {
+      "id": "spot-tikka",
+      "title": "Char-Grilled Paneer Tikka Platter",
+      "subtitle": "Smoky clay-oven paneer marinated in yoghurt & warm Indian spices with mint chutney.",
+      "badge": "Starters · ₹330",
+      "categoryId": "starters",
+      "image": "/images/dining/dish-paneer-tikka-platter.webp",
+      "isPortrait": false
+    },
+    {
+      "id": "spot-pasta",
+      "title": "Pink Sauce Pasta & Garlic Toast",
+      "subtitle": "Creamy tomato-alfredo penne finished with melted cheese, olives, and herbed garlic toast.",
+      "badge": "Pizza & Pasta · ₹345",
+      "categoryId": "pizza-pasta",
+      "image": "/images/dining/dish-pink-sauce-pasta.webp",
+      "isPortrait": false
+    },
+    {
+      "id": "spot-rice",
+      "title": "Baked Cheese & Triple Rice Craft",
+      "subtitle": "Generously layered fried rice topped with golden molten cheese and fresh herbs.",
+      "badge": "Rice & Noodles",
+      "categoryId": "fried-rice-noodles",
+      "image": "/images/dining/dish-cheese-rice.webp",
+      "isPortrait": false
+    },
+    {
+      "id": "spot-salad",
+      "title": "Garden Green Salad",
+      "subtitle": "Hand-carved crisp cucumber, carrot, tomato rose, and beetroot juliennes.",
+      "badge": "Soups & Salads · ₹100",
+      "categoryId": "soups-salads",
+      "image": "/images/dining/dish-garden-salad.webp",
+      "isPortrait": false
+    }
+  ],
+  "mocktailCounter": {
+    "sectionLabel": { "index": "BAR", "label": "In-House Refreshments" },
+    "heading": "The Signature Mocktail Counter",
+    "description": "Anchored beside our cognac-and-marble dining room under backlit brass lettering, our ribbed-oak Mocktail Counter pours zero-proof botanical coolers, chilled berry coupes, and vibrant citrus refreshers tailored to pure-veg dining and family celebrations.",
+    "badge": "Zero-Proof Craft · Dine-In & Events",
+    "note": "Ask our stewards at the Mocktail Counter for seasonal pours and banquet beverage pairings.",
+    "ctaText": "Enquire for Dining & Events",
+    "whatsappMessage": "Hello Sarovar Elite! I'd like to enquire about dining reservations or mocktail counter packages for our group.",
+    "highlights": [
+      {
+        "id": "mk-counter",
+        "title": "Ribbed-Oak Mocktail Bar",
+        "subtitle": "Dedicated in-house beverage bar inside our main dining wing.",
+        "image": "/images/dining/dining-mocktail-counter.webp",
+        "isPortrait": true
+      },
+      {
+        "id": "mk-blue",
+        "title": "Chilled Blue Citrus Cooler",
+        "subtitle": "Crushed-ice citrus splash topped with fresh lime wheel.",
+        "image": "/images/dining/mocktail-blue-citrus.webp",
+        "isPortrait": false
+      },
+      {
+        "id": "mk-berry",
+        "title": "Ruby Berry Coupe",
+        "subtitle": "Tangy orchard berry blend poured chilled in coupe crystal.",
+        "image": "/images/dining/mocktail-berry-coupe.webp",
+        "isPortrait": false
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "soups-salads",
+      "name": "Soups and Salads",
+      "description": "Comforting 350 ml hot broths and hand-carved crisp garden salads prepared fresh to begin your meal.",
+      "subcategories": [
+        {
+          "id": "soups",
+          "name": "Soups",
+          "items": [
+            { "id": "soup-manchow", "name": "Veg Manchow Soup", "quantity": "350 ml", "price": 140, "isVeg": true },
+            { "id": "soup-hot-sour", "name": "Hot and Sour Soup", "quantity": "350 ml", "price": 140, "isVeg": true },
+            { "id": "soup-lemon-coriander", "name": "Lemon Coriander Soup", "quantity": "350 ml", "price": 140, "isVeg": true },
+            { "id": "soup-cream-tomato", "name": "Cream of Tomato Soup", "quantity": "350 ml", "price": 125, "isVeg": true },
+            { "id": "soup-cream-palak", "name": "Cream of Palak Soup", "quantity": "350 ml", "price": 165, "isVeg": true },
+            { "id": "soup-french-onion", "name": "French Onion Soup", "quantity": "350 ml", "price": 170, "isVeg": true },
+            { "id": "soup-tomato-basil", "name": "Tomato Basil Soup", "quantity": "350 ml", "price": 170, "isVeg": true },
+            { "id": "soup-cheese-corn-tomato", "name": "Cheese Corn Tomato Soup", "quantity": "350 ml", "price": 175, "isVeg": true },
+            { "id": "soup-broccoli-almond", "name": "Broccoli Almond Soup", "quantity": "350 ml", "price": 190, "isVeg": true },
+            { "id": "soup-mexican-tortilla", "name": "Mexican Tortilla Soup", "quantity": "350 ml", "price": 220, "isVeg": true }
+          ]
+        },
+        {
+          "id": "salads",
+          "name": "Salads",
+          "items": [
+            { "id": "salad-green", "name": "Green Salad", "quantity": "200 g", "price": 100, "isVeg": true, "image": "/images/dining/dish-garden-salad.webp" },
+            { "id": "salad-tomato", "name": "Tomato Salad", "quantity": "200 g", "price": 80, "isVeg": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "name": "Starters",
+      "description": "Generous 300 g tandoor-grilled kebabs, signature marinated paneer tikkas, and crisp soya chaap.",
+      "items": [
+        { "id": "st-hara-bhara", "name": "Hara Bhara Kebab", "quantity": "300 g", "price": 275, "isVeg": true },
+        { "id": "st-veg-seekh", "name": "Veg Seekh Kebab", "quantity": "300 g", "price": 305, "isVeg": true },
+        { "id": "st-kashmiri-seekh", "name": "Kashmiri Seekh Kebab", "quantity": "300 g", "price": 335, "isVeg": true },
+        { "id": "st-mushroom-tikka", "name": "Mushroom Tikka", "quantity": "300 g", "price": 330, "isVeg": true },
+        { "id": "st-paneer-malai-tikka", "name": "Paneer Malai Tikka", "quantity": "300 g", "price": 330, "isVeg": true },
+        { "id": "st-paneer-tikka-dry", "name": "Paneer Tikka Dry", "quantity": "300 g", "price": 330, "isVeg": true, "isChefSpecial": true, "image": "/images/dining/dish-paneer-tikka-platter.webp" },
+        { "id": "st-pahadi-paneer", "name": "Pahadi Paneer Tikka", "quantity": "300 g", "price": 345, "isVeg": true },
+        { "id": "st-lemon-garlic-paneer", "name": "Lemon Garlic Paneer Tikka", "quantity": "300 g", "price": 345, "isVeg": true },
+        { "id": "st-peri-peri-paneer", "name": "Peri Peri Paneer Tikka", "quantity": "300 g", "price": 345, "isVeg": true },
+        { "id": "st-chilli-garlic-paneer", "name": "Chilli Garlic Paneer Tikka", "quantity": "300 g", "price": 350, "isVeg": true },
+        { "id": "st-cheese-loaded-paneer", "name": "Special Cheese Loaded Paneer Tikka", "quantity": "300 g", "price": 350, "isVeg": true, "isChefSpecial": true },
+        { "id": "st-malai-soya", "name": "Malai Soya Chaap", "quantity": "300 g", "price": 345, "isVeg": true },
+        { "id": "st-peri-peri-soya", "name": "Peri Peri Soya Chaap", "quantity": "300 g", "price": 350, "isVeg": true }
+      ]
+    },
+    {
+      "id": "main-course",
+      "name": "Main Course",
+      "description": "78 pure-vegetarian curries spanning North Indian vegetable & paneer classics, kaju & kofta delicacies, slow-simmered dals, and authentic Kathiyawadi home-style dishes.",
+      "subcategories": [
+        {
+          "id": "mc-veg",
+          "name": "Vegetable Main Course",
+          "items": [
+            { "id": "mc-veg-kadai", "name": "Veg Kadai", "quantity": "450 g", "price": 220, "isVeg": true },
+            { "id": "mc-sarovar-veg", "name": "Special Sarovar Elite Veg", "quantity": "450 g", "price": 345, "isVeg": true, "isChefSpecial": true },
+            { "id": "mc-chana-masala", "name": "Chana Masala", "quantity": "450 g", "price": 190, "isVeg": true },
+            { "id": "mc-aloo-matar", "name": "Aloo Matar", "quantity": "450 g", "price": 190, "isVeg": true },
+            { "id": "mc-plain-palak", "name": "Plain Palak", "quantity": "450 g", "price": 190, "isVeg": true },
+            { "id": "mc-aloo-palak", "name": "Aloo Palak", "quantity": "450 g", "price": 190, "isVeg": true },
+            { "id": "mc-mix-veg", "name": "Mix Veg", "quantity": "450 g", "price": 200, "isVeg": true },
+            { "id": "mc-palak-methi-malai", "name": "Palak Methi Malai", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-jaipuri", "name": "Veg Jaipuri", "quantity": "450 g", "price": 220, "isVeg": true },
+            { "id": "mc-veg-kohlapuri", "name": "Veg Kohlapuri", "quantity": "450 g", "price": 220, "isVeg": true },
+            { "id": "mc-veg-hyderabadi", "name": "Veg Hyderabadi", "quantity": "450 g", "price": 220, "isVeg": true },
+            { "id": "mc-veg-hariyali", "name": "Veg Hariyali", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-handi", "name": "Veg Handi", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-tawa", "name": "Veg Tawa Masala", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-makhanwala", "name": "Veg Makhanwala", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-toofani", "name": "Veg Toofani", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-jafrani", "name": "Veg Jafrani", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "mc-veg-angara", "name": "Veg Angara", "quantity": "450 g", "price": 265, "isVeg": true },
+            { "id": "mc-veg-miloni", "name": "Veg Miloni", "quantity": "450 g", "price": 265, "isVeg": true },
+            { "id": "mc-deewani-handi", "name": "Deewani Handi", "quantity": "450 g", "price": 265, "isVeg": true },
+            { "id": "mc-navratna-korma", "name": "Navratna Korma Sweet", "quantity": "450 g", "price": 285, "isVeg": true },
+            { "id": "mc-subz-nizami", "name": "Subz Nizami Ka Mela", "quantity": "450 g", "price": 285, "isVeg": true }
+          ]
+        },
+        {
+          "id": "mc-dal",
+          "name": "Dal Special",
+          "items": [
+            { "id": "dal-fry", "name": "Dal Fry", "quantity": "450 g", "price": 170, "isVeg": true },
+            { "id": "dal-tadka", "name": "Dal Tadka", "quantity": "450 g", "price": 185, "isVeg": true },
+            { "id": "dal-gheewali", "name": "Gheewali Dal", "quantity": "450 g", "price": 180, "isVeg": true },
+            { "id": "dal-palak", "name": "Dal Palak", "quantity": "450 g", "price": 195, "isVeg": true }
+          ]
+        },
+        {
+          "id": "mc-paneer",
+          "name": "Paneer Main Course",
+          "items": [
+            { "id": "pan-butter-masala", "name": "Paneer Butter Masala", "quantity": "450 g", "price": 240, "isVeg": true },
+            { "id": "pan-sarovar-special", "name": "Special Sarovar Elite Paneer", "quantity": "450 g", "price": 390, "isVeg": true, "isChefSpecial": true, "image": "/images/dining/dish-paneer-signature.webp" },
+            { "id": "pan-mutter", "name": "Paneer Mutter Masala", "quantity": "450 g", "price": 220, "isVeg": true },
+            { "id": "pan-palak", "name": "Palak Paneer", "quantity": "450 g", "price": 240, "isVeg": true },
+            { "id": "pan-tikka-masala", "name": "Paneer Tikka Masala", "quantity": "450 g", "price": 230, "isVeg": true },
+            { "id": "pan-handi", "name": "Paneer Handi", "quantity": "450 g", "price": 240, "isVeg": true },
+            { "id": "pan-kadai", "name": "Paneer Kadai", "quantity": "450 g", "price": 240, "isVeg": true },
+            { "id": "pan-tawa", "name": "Paneer Tawa Masala", "quantity": "450 g", "price": 240, "isVeg": true },
+            { "id": "pan-hyderabadi", "name": "Paneer Hyderabadi", "quantity": "450 g", "price": 255, "isVeg": true },
+            { "id": "pan-chatpata", "name": "Paneer Chatpata", "quantity": "450 g", "price": 255, "isVeg": true },
+            { "id": "pan-toofani", "name": "Paneer Toofani", "quantity": "450 g", "price": 265, "isVeg": true },
+            { "id": "pan-balti", "name": "Paneer Balti", "quantity": "450 g", "price": 270, "isVeg": true },
+            { "id": "pan-angara", "name": "Paneer Angara", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "pan-lababdar", "name": "Paneer Lababdar", "quantity": "450 g", "price": 335, "isVeg": true },
+            { "id": "pan-bhurji", "name": "Paneer Bhurji", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "pan-shahi", "name": "Shahi Paneer", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "pan-garlic-tawa", "name": "Paneer Garlic Tawa", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "pan-cheese-butter", "name": "Cheese Paneer Butter Masala", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "pan-mushroom", "name": "Paneer Mushroom Masala", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "pan-kaju", "name": "Kaju Paneer Masala", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "cheese-angara", "name": "Cheese Angara", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "cheese-butter-masala", "name": "Cheese Butter Masala", "quantity": "450 g", "price": 320, "isVeg": true }
+          ]
+        },
+        {
+          "id": "mc-kaju",
+          "name": "Kaju Special",
+          "items": [
+            { "id": "kaju-masala", "name": "Kaju Masala", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "khoya-kaju", "name": "Khoya Kaju", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "kaju-curry", "name": "Kaju Curry", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "kaju-butter-masala", "name": "Kaju Butter Masala", "quantity": "450 g", "price": 345, "isVeg": true }
+          ]
+        },
+        {
+          "id": "mc-kofta",
+          "name": "Kofta Special",
+          "items": [
+            { "id": "kofta-veg", "name": "Veg Kofta", "quantity": "450 g", "price": 270, "isVeg": true },
+            { "id": "kofta-malai", "name": "Malai Kofta", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "kofta-nargis", "name": "Nargis Kofta", "quantity": "450 g", "price": 275, "isVeg": true },
+            { "id": "kofta-shabnami", "name": "Shabnami Kofta", "quantity": "450 g", "price": 300, "isVeg": true },
+            { "id": "kofta-paneer", "name": "Paneer Kofta", "quantity": "450 g", "price": 280, "isVeg": true },
+            { "id": "kofta-kaju", "name": "Kaju Kofta", "quantity": "450 g", "price": 310, "isVeg": true },
+            { "id": "kofta-cheese", "name": "Cheese Kofta", "quantity": "450 g", "price": 300, "isVeg": true }
+          ]
+        },
+        {
+          "id": "mc-kathiawadi",
+          "name": "Kathiawadi Main Course",
+          "items": [
+            { "id": "kath-kaju-gathiya", "name": "Kaju Gathiya", "quantity": "300 g", "price": 170, "isVeg": true, "isChefSpecial": true },
+            { "id": "kath-undhiyu", "name": "Undhiyu", "quantity": "300 g", "price": 170, "isVeg": true, "isChefSpecial": true },
+            { "id": "kath-ringan-bharta", "name": "Ringan Bharta", "quantity": "300 g", "price": 145, "isVeg": true },
+            { "id": "kath-sev-tomato", "name": "Sev Tomato", "quantity": "300 g", "price": 145, "isVeg": true },
+            { "id": "kath-lasaniya-batata", "name": "Lasaniya Batata", "quantity": "300 g", "price": 145, "isVeg": true },
+            { "id": "kath-gathiya-shaak", "name": "Gathiya Nu Shaak", "quantity": "300 g", "price": 145, "isVeg": true },
+            { "id": "kath-rajwadi-dhokli", "name": "Rajwadi Dhokli", "quantity": "300 g", "price": 145, "isVeg": true },
+            { "id": "kath-gobi-tomato", "name": "Gobi Tomato", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-gobi-vatana", "name": "Gobi Vatana", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-vatana-tomato", "name": "Vatana Tomato", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-flower-tomato", "name": "Flower Tomato", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-flower-batata", "name": "Flower Batata", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-kanda-batata", "name": "Kanda Batata", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-bhindi-fry", "name": "Bhindi Fry", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-bhindi-masala", "name": "Bhindi Masala", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-dahi-bhindi", "name": "Dahi Bhindi", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-sukhi-bhaji", "name": "Sukhi Bhaji Batata", "quantity": "300 g", "price": 170, "isVeg": true },
+            { "id": "kath-jeera-batata", "name": "Jeera Batata", "quantity": "300 g", "price": 165, "isVeg": true },
+            { "id": "kath-vaghareli-dahi", "name": "Vaghareli Dahi", "quantity": "300 g", "price": 160, "isVeg": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breads",
+      "name": "Breads",
+      "description": "Traditional Bajra & Jowar rotlas alongside soft tawa chapatis, parathas, kulchas, and clay-tandoor naans.",
+      "items": [
+        { "id": "br-plain-chapati", "name": "Plain Chapati", "quantity": null, "price": 17, "isVeg": true },
+        { "id": "br-butter-chapati", "name": "Butter Chapati", "quantity": null, "price": 23, "isVeg": true },
+        { "id": "br-bajra-rotla", "name": "Bajra Rotla", "quantity": null, "price": 30, "isVeg": true },
+        { "id": "br-jowar-rotla", "name": "Jowar Rotla", "quantity": null, "price": 35, "isVeg": true },
+        { "id": "br-bajra-butter-rotla", "name": "Bajra Butter Rotla", "quantity": null, "price": 35, "isVeg": true },
+        { "id": "br-jowar-butter-rotla", "name": "Jowar Butter Rotla", "quantity": null, "price": 40, "isVeg": true },
+        { "id": "br-plain-tandoori", "name": "Plain Tandoori Roti", "quantity": null, "price": 30, "isVeg": true },
+        { "id": "br-butter-tandoori", "name": "Butter Tandoori Roti", "quantity": null, "price": 35, "isVeg": true },
+        { "id": "br-plain-tawa-paratha", "name": "Plain Tawa Paratha", "quantity": null, "price": 30, "isVeg": true },
+        { "id": "br-butter-tawa-paratha", "name": "Butter Tawa Paratha", "quantity": null, "price": 35, "isVeg": true },
+        { "id": "br-plain-kulcha", "name": "Plain Kulcha", "quantity": null, "price": 45, "isVeg": true },
+        { "id": "br-butter-kulcha", "name": "Butter Kulcha", "quantity": null, "price": 50, "isVeg": true },
+        { "id": "br-plain-naan", "name": "Plain Naan", "quantity": null, "price": 50, "isVeg": true },
+        { "id": "br-butter-naan", "name": "Butter Naan", "quantity": null, "price": 60, "isVeg": true },
+        { "id": "br-garlic-naan", "name": "Garlic Naan", "quantity": null, "price": 80, "isVeg": true },
+        { "id": "br-chilli-garlic-naan", "name": "Chilli Garlic Naan", "quantity": null, "price": 105, "isVeg": true },
+        { "id": "br-cheese-garlic-naan", "name": "Cheese Garlic Naan", "quantity": null, "price": 105, "isVeg": true },
+        { "id": "br-stuffed-cheese-naan", "name": "Stuffed Cheese Naan", "quantity": null, "price": 105, "isVeg": true },
+        { "id": "br-plain-laccha", "name": "Plain Laccha Paratha", "quantity": null, "price": 60, "isVeg": true },
+        { "id": "br-butter-laccha", "name": "Butter Laccha Paratha", "quantity": null, "price": 65, "isVeg": true }
+      ]
+    },
+    {
+      "id": "dosa",
+      "name": "Dosa",
+      "description": "Golden crispy South Indian dosas alongside signature house specialties like Jini Roll, Ghotala, Pizza, and Matka Dosa.",
+      "items": [
+        { "id": "dosa-plain", "name": "Plain Dosa", "quantity": null, "price": 115, "isVeg": true },
+        { "id": "dosa-masala", "name": "Masala Dosa", "quantity": null, "price": 160, "isVeg": true },
+        { "id": "dosa-mysore-masala", "name": "Mysore Masala Dosa", "quantity": null, "price": 185, "isVeg": true },
+        { "id": "dosa-cheese", "name": "Cheese Dosa", "quantity": null, "price": 160, "isVeg": true },
+        { "id": "dosa-cheese-masala", "name": "Cheese Masala Dosa", "quantity": null, "price": 170, "isVeg": true },
+        { "id": "dosa-pepper", "name": "Pepper Dosa", "quantity": null, "price": 140, "isVeg": true },
+        { "id": "dosa-pepper-masala", "name": "Pepper Masala Dosa", "quantity": null, "price": 160, "isVeg": true },
+        { "id": "dosa-jini-roll", "name": "Jini Roll Dosa", "quantity": null, "price": 240, "isVeg": true, "isChefSpecial": true },
+        { "id": "dosa-rawa-masala", "name": "Rawa Masala Dosa", "quantity": null, "price": 230, "isVeg": true },
+        { "id": "dosa-rawa-plain", "name": "Rawa Plain Dosa", "quantity": null, "price": 205, "isVeg": true },
+        { "id": "dosa-rawa-onion", "name": "Rawa Onion Dosa", "quantity": null, "price": 210, "isVeg": true },
+        { "id": "dosa-cheese-diamond", "name": "Cheese Diamond Dosa", "quantity": null, "price": 220, "isVeg": true },
+        { "id": "dosa-spring", "name": "Spring Dosa", "quantity": null, "price": 220, "isVeg": true },
+        { "id": "dosa-surma-ghotala", "name": "Surma Ghotala Dosa", "quantity": null, "price": 250, "isVeg": true },
+        { "id": "dosa-pizza", "name": "Pizza Dosa", "quantity": null, "price": 255, "isVeg": true },
+        { "id": "dosa-candle", "name": "Candle Dosa", "quantity": null, "price": 285, "isVeg": true },
+        { "id": "dosa-matka", "name": "Matka Dosa", "quantity": null, "price": 195, "isVeg": true }
+      ]
+    },
+    {
+      "id": "rice-biryani",
+      "name": "Rice and Biryani",
+      "description": "Wholesome 400 g khichdis & pulaos, comforting Kathiyawadi bhat-kadi bowls, and aromatic vegetarian biryanis.",
+      "subcategories": [
+        {
+          "id": "rb-rice",
+          "name": "Rice",
+          "items": [
+            { "id": "rc-dal-khichdi", "name": "Dal Khichdi", "quantity": "400 g", "price": 175, "isVeg": true },
+            { "id": "rc-palak-khichdi", "name": "Palak Khichdi", "quantity": "400 g", "price": 175, "isVeg": true },
+            { "id": "rc-steamed-rice", "name": "Steamed Rice", "quantity": "400 g", "price": 110, "isVeg": true },
+            { "id": "rc-jeera-rice", "name": "Jeera Rice", "quantity": "400 g", "price": 125, "isVeg": true },
+            { "id": "rc-masala-dal-khichdi", "name": "Masala Dal Khichdi", "quantity": "400 g", "price": 175, "isVeg": true },
+            { "id": "rc-matar-pulao", "name": "Matar Pulao", "quantity": "400 g", "price": 170, "isVeg": true },
+            { "id": "rc-veg-pulao", "name": "Veg Pulao", "quantity": "400 g", "price": 170, "isVeg": true },
+            { "id": "rc-veg-paneer-pulao", "name": "Veg Paneer Pulao", "quantity": "400 g", "price": 195, "isVeg": true },
+            { "id": "rc-tawa-pulao", "name": "Tawa Pulao", "quantity": "400 g", "price": 195, "isVeg": true },
+            { "id": "rc-kaju-pulao", "name": "Kaju Pulao", "quantity": "400 g", "price": 195, "isVeg": true }
+          ]
+        },
+        {
+          "id": "rb-kathiyawadi-bhat",
+          "name": "Kathiyawadi Bhat",
+          "note": "Customisable spice & preparation options available on request.",
+          "items": [
+            { "id": "kb-masala-khichdi-kadi", "name": "Masala Khichdi Kadi", "quantity": null, "price": 150, "isVeg": true, "isCustomisable": true },
+            { "id": "kb-dal-bhat", "name": "Dal Bhat", "quantity": null, "price": 125, "isVeg": true, "isCustomisable": true },
+            { "id": "kb-kadi-khichdi", "name": "Kadi Khichdi", "quantity": null, "price": 125, "isVeg": true, "isCustomisable": true },
+            { "id": "kb-jeera-khichdi-kadi", "name": "Jeera Khichdi Kadi", "quantity": null, "price": 135, "isVeg": true, "isCustomisable": true },
+            { "id": "kb-masala-rice", "name": "Masala Rice", "quantity": null, "price": 150, "isVeg": true, "isCustomisable": true }
+          ]
+        },
+        {
+          "id": "rb-biryani",
+          "name": "Biryani",
+          "items": [
+            { "id": "bir-veg", "name": "Veg Biryani", "quantity": "400 g", "price": 195, "isVeg": true },
+            { "id": "bir-hyderabadi", "name": "Hyderabadi Biryani", "quantity": "400 g", "price": 210, "isVeg": true },
+            { "id": "bir-handi", "name": "Handi Biryani", "quantity": "400 g", "price": 210, "isVeg": true },
+            { "id": "bir-dum", "name": "Dum Biryani", "quantity": "400 g", "price": 220, "isVeg": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese",
+      "description": "High-flame 350 g Indo-Chinese starters & crisp wok-tossed paneer specialties.",
+      "items": [
+        { "id": "ch-veg-manchurian", "name": "Veg Manchurian", "quantity": "350 g", "price": 180, "isVeg": true },
+        { "id": "ch-veg-65", "name": "Veg 65", "quantity": "350 g", "price": 185, "isVeg": true },
+        { "id": "ch-veg-lollipop", "name": "Veg Lollipop", "quantity": "350 g", "price": 250, "isVeg": true },
+        { "id": "ch-veg-crispy", "name": "Veg Crispy", "quantity": "350 g", "price": 290, "isVeg": true },
+        { "id": "ch-paneer-chilli", "name": "Paneer Chilli", "quantity": "350 g", "price": 290, "isVeg": true },
+        { "id": "ch-lemon-paneer", "name": "Lemon Paneer", "quantity": "350 g", "price": 295, "isVeg": true },
+        { "id": "ch-schezwan-paneer", "name": "Schezwan Paneer", "quantity": "350 g", "price": 295, "isVeg": true },
+        { "id": "ch-dragon-paneer", "name": "Dragon Paneer", "quantity": "350 g", "price": 295, "isVeg": true },
+        { "id": "ch-burnt-garlic-paneer", "name": "Burnt Garlic Paneer", "quantity": "350 g", "price": 295, "isVeg": true }
+      ]
+    },
+    {
+      "id": "fried-rice-noodles",
+      "name": "Fried Rice and Noodles",
+      "description": "Aromatic 350 g wok-fired fried rice varieties, triple rice platters, and slurpy Hakka & Schezwan noodles.",
+      "subcategories": [
+        {
+          "id": "frn-rice",
+          "name": "Fried Rice",
+          "items": [
+            { "id": "fr-manchurian", "name": "Manchurian Fried Rice", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "fr-veg", "name": "Veg Fried Rice", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "fr-schezwan", "name": "Schezwan Fried Rice", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "fr-singapuri", "name": "Singapuri Fried Rice", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "fr-combination", "name": "Combination Fried Rice", "quantity": "350 g", "price": 205, "isVeg": true },
+            { "id": "fr-chilli-garlic", "name": "Chilli Garlic Fried Rice", "quantity": "350 g", "price": 205, "isVeg": true },
+            { "id": "fr-mushroom", "name": "Mushroom Fried Rice", "quantity": "350 g", "price": 205, "isVeg": true },
+            { "id": "fr-burnt-garlic", "name": "Burnt Garlic Fried Rice", "quantity": "350 g", "price": 210, "isVeg": true },
+            { "id": "fr-triple", "name": "Triple Fried Rice", "quantity": "350 g", "price": 290, "isVeg": true, "isChefSpecial": true, "image": "/images/dining/dish-cheese-rice.webp" },
+            { "id": "fr-thai-classic", "name": "Thai Classic Fried Rice", "quantity": "350 g", "price": 295, "isVeg": true }
+          ]
+        },
+        {
+          "id": "frn-noodles",
+          "name": "Noodles",
+          "items": [
+            { "id": "nd-hakka", "name": "Hakka Noodles", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "nd-schezwan", "name": "Schezwan Noodles", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "nd-manchurian", "name": "Manchurian Noodles", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "nd-singapuri", "name": "Singapuri Noodles", "quantity": "350 g", "price": 175, "isVeg": true },
+            { "id": "nd-chilli-garlic", "name": "Chilli Garlic Noodles", "quantity": "350 g", "price": 205, "isVeg": true },
+            { "id": "nd-mushroom", "name": "Mushroom Noodles", "quantity": "350 g", "price": 205, "isVeg": true },
+            { "id": "nd-burnt-garlic", "name": "Burnt Garlic Noodles", "quantity": "350 g", "price": 210, "isVeg": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza-pasta",
+      "name": "Pizza and Pasta",
+      "description": "Fresh 8-inch stone-baked vegetarian pizzas alongside 350 g creamy pastas & baked macaroni.",
+      "subcategories": [
+        {
+          "id": "pp-pizza",
+          "name": "Pizza",
+          "items": [
+            { "id": "pz-special-sarovar", "name": "Special Sarovar Pizza", "quantity": "8 inches", "price": 365, "isVeg": true, "isChefSpecial": true },
+            { "id": "pz-veg", "name": "Veg Pizza", "quantity": "8 inches", "price": 250, "isVeg": true },
+            { "id": "pz-cheese", "name": "Cheese Pizza", "quantity": "8 inches", "price": 265, "isVeg": true },
+            { "id": "pz-italian", "name": "Italian Pizza", "quantity": "8 inches", "price": 320, "isVeg": true },
+            { "id": "pz-mushroom", "name": "Mushroom Pizza", "quantity": "8 inches", "price": 280, "isVeg": true },
+            { "id": "pz-paneer-tikka", "name": "Paneer Tikka Pizza", "quantity": "8 inches", "price": 325, "isVeg": true },
+            { "id": "pz-margherita", "name": "Margherita Pizza", "quantity": "8 inches", "price": 250, "isVeg": true },
+            { "id": "pz-mexican", "name": "Mexican Pizza", "quantity": "8 inches", "price": 335, "isVeg": true },
+            { "id": "pz-50-50", "name": "50 50 Pizza", "quantity": "8 inches", "price": 335, "isVeg": true },
+            { "id": "pz-classic", "name": "Classic Pizza", "quantity": "8 inches", "price": 335, "isVeg": true },
+            { "id": "pz-garden-fresh", "name": "Garden Fresh Pizza", "quantity": "8 inches", "price": 335, "isVeg": true }
+          ]
+        },
+        {
+          "id": "pp-pasta",
+          "name": "Pasta",
+          "items": [
+            { "id": "pa-penne-arrabiata", "name": "Penne Arrabiata", "quantity": "350 g", "price": 320, "isVeg": true },
+            { "id": "pa-alfredo", "name": "Alfredo Pasta", "quantity": "350 g", "price": 325, "isVeg": true },
+            { "id": "pa-pink-sauce", "name": "Pink Sauce Pasta", "quantity": "350 g", "price": 345, "isVeg": true, "isChefSpecial": true, "image": "/images/dining/dish-pink-sauce-pasta.webp" },
+            { "id": "pa-mexican", "name": "Mexican Pasta", "quantity": "350 g", "price": 355, "isVeg": true },
+            { "id": "pa-baked-macaroni", "name": "Baked Macaroni with Pineapple", "quantity": "350 g", "price": 320, "isVeg": true }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": "Sandwiches",
+      "description": "Quick light bites, classic toast combos, and generous cheese grilled sandwiches for anytime cravings.",
+      "items": [
+        { "id": "sw-veg", "name": "Veg Sandwich", "quantity": null, "price": 90, "isVeg": true },
+        { "id": "sw-cheese", "name": "Cheese Sandwich", "quantity": null, "price": 100, "isVeg": true },
+        { "id": "sw-veg-cheese", "name": "Veg Cheese Sandwich", "quantity": null, "price": 115, "isVeg": true },
+        { "id": "sw-bread-butter", "name": "Bread Butter", "quantity": null, "price": 65, "isVeg": true },
+        { "id": "sw-bread-butter-jam", "name": "Bread Butter Jam", "quantity": null, "price": 80, "isVeg": true },
+        { "id": "sw-toast-butter", "name": "Toast Butter", "quantity": null, "price": 80, "isVeg": true },
+        { "id": "sw-toast-butter-jam", "name": "Toast Butter Jam", "quantity": null, "price": 95, "isVeg": true },
+        { "id": "sw-veg-toast", "name": "Veg Toast Sandwich", "quantity": null, "price": 105, "isVeg": true },
+        { "id": "sw-veg-cheese-toast", "name": "Veg Cheese Toast Sandwich", "quantity": null, "price": 135, "isVeg": true },
+        { "id": "sw-veg-grilled", "name": "Veg Grilled Sandwich", "quantity": null, "price": 150, "isVeg": true },
+        { "id": "sw-veg-cheese-grilled", "name": "Veg Cheese Grilled Sandwich", "quantity": null, "price": 170, "isVeg": true }
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "description": "22 evening crowd-pleasers — sizzling Pav Bhaji, spring rolls, nachos, tacos, quesadillas, bruschetta & fries.",
+      "items": [
+        { "id": "sn-spring-roll", "name": "Veg Spring Roll", "quantity": "350 g", "price": 255, "isVeg": true },
+        { "id": "sn-schezwan-ball", "name": "Schezwan Ball", "quantity": "350 g", "price": 220, "isVeg": true },
+        { "id": "sn-cheese-corn-ball", "name": "Cheese Corn Ball", "quantity": "350 g", "price": 290, "isVeg": true },
+        { "id": "sn-french-fries", "name": "French Fries", "quantity": "200 g", "price": 140, "isVeg": true },
+        { "id": "sn-peri-peri-fries", "name": "Peri Peri French Fries", "quantity": "200 g", "price": 145, "isVeg": true },
+        { "id": "sn-garlic-bread", "name": "Garlic Bread", "quantity": "150 g", "price": 205, "isVeg": true },
+        { "id": "sn-bruschetta", "name": "Bruschetta", "quantity": "150 g", "price": 200, "isVeg": true },
+        { "id": "sn-cheese-chilli-toast", "name": "Cheese Chilli Toast", "quantity": "150 g", "price": 200, "isVeg": true },
+        { "id": "sn-pesto-paneer", "name": "Pesto Paneer", "quantity": "350 g", "price": 390, "isVeg": true },
+        { "id": "sn-cheese-sauce-nachos", "name": "Cheese Sauce Nachos", "quantity": "200 g", "price": 310, "isVeg": true },
+        { "id": "sn-mexican-nachos", "name": "Mexican Nachos", "quantity": "200 g", "price": 315, "isVeg": true },
+        { "id": "sn-tex-mex-nachos", "name": "Tex Mex Nachos", "quantity": "250 g", "price": 380, "isVeg": true },
+        { "id": "sn-mexican-tacos", "name": "Mexican Tacos", "quantity": "300 g", "price": 355, "isVeg": true },
+        { "id": "sn-mexican-quesadilla", "name": "Mexican Quesadilla", "quantity": "350 g", "price": 390, "isVeg": true },
+        { "id": "sn-mexican-spring-roll", "name": "Mexican Spring Roll", "quantity": "350 g", "price": 310, "isVeg": true },
+        { "id": "sn-thai-spring-roll", "name": "Thai Spring Roll", "quantity": "350 g", "price": 315, "isVeg": true },
+        { "id": "sn-pav-bhaji", "name": "Pav Bhaji", "quantity": null, "price": 160, "isVeg": true, "isCustomisable": true },
+        { "id": "sn-butter-pav-bhaji", "name": "Butter Pav Bhaji", "quantity": null, "price": 170, "isVeg": true, "isCustomisable": true },
+        { "id": "sn-cheese-pav-bhaji", "name": "Cheese Pav Bhaji", "quantity": null, "price": 195, "isVeg": true, "isCustomisable": true },
+        { "id": "sn-masala-pav", "name": "Masala Pav", "quantity": null, "price": 140, "isVeg": true },
+        { "id": "sn-mexican-trio", "name": "Mexican Trio", "quantity": "350 g", "price": 390, "isVeg": true },
+        { "id": "sn-mexican-enchiladas", "name": "Mexican Enchiladas", "quantity": "350 g", "price": 390, "isVeg": true }
+      ]
+    },
+    {
+      "id": "accompaniments",
+      "name": "Accompaniments",
+      "description": "Crisp roasted or masala papads, cool raita, and fresh curd to balance every spiced course.",
+      "items": [
+        { "id": "acc-fried-papad", "name": "Fried Papad", "quantity": null, "price": 30, "isVeg": true },
+        { "id": "acc-roasted-papad", "name": "Roasted Papad", "quantity": null, "price": 23, "isVeg": true },
+        { "id": "acc-masala-papad", "name": "Masala Papad", "quantity": null, "price": 45, "isVeg": true },
+        { "id": "acc-curd", "name": "Curd", "quantity": "120 g", "price": 40, "isVeg": true },
+        { "id": "acc-veg-raita", "name": "Veg Raita", "quantity": "150 g", "price": 90, "isVeg": true }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "description": "Warm traditional Indian sweetness to close a hearty meal.",
+      "items": [
+        { "id": "des-gulab-jamun", "name": "Gulab Jamun", "quantity": "40 g", "price": 30, "isVeg": true }
+      ]
+    }
+  ]
+}

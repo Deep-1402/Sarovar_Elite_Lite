@@ -1,0 +1,212 @@
+[
+  {
+    "id": "all-spaces",
+    "label": "Property & Spaces",
+    "categories": [
+      {
+        "id": "architecture-lobby",
+        "name": "Architecture & Atrium",
+        "description": "Double-height entrance, flamed onyx reception, sculpted wave brass chandelier, and daylight NH 48 facade.",
+        "images": [
+          {
+            "id": "gal-facade",
+            "src": "/images/lobby/exterior-facade-day.webp",
+            "alt": "Sarovar Elite exterior facade on NH 48, Navsari featuring fluted terracotta cladding, glass balconies, and ESTD 1989 pure-veg signage",
+            "caption": "Sarovar Elite Facade · NH 48, Navsari",
+            "locationTag": "Exterior",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-chandelier",
+            "src": "/images/lobby/lobby-reception-chandelier.webp",
+            "alt": "Sculpted wave brass chandelier suspended above smoked espresso reception desk and backlit amber marble wall",
+            "caption": "Reception & Sculpted Brass Wave Chandelier",
+            "locationTag": "Atrium Lobby",
+            "orientation": "portrait"
+          },
+          {
+            "id": "gal-atrium",
+            "src": "/images/lobby/lobby-atrium-lounge.webp",
+            "alt": "Double-height lobby lounge with curved Midnight Prussian and cream boucle sofas overlooking reception",
+            "caption": "Atrium Seating & Mezzanine Overview",
+            "locationTag": "Lobby Lounge",
+            "orientation": "portrait"
+          },
+          {
+            "id": "gal-planters",
+            "src": "/images/lobby/lobby-entrance-planters.webp",
+            "alt": "Glass atrium entrance framed by three textured travertine ceramic planters and sunlit foliage",
+            "caption": "Sunlit Atrium Entrance & Planters",
+            "locationTag": "Entrance",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "id": "suites-rooms",
+        "name": "Suites & Guest Rooms",
+        "description": "26 rooms uniting travertine marble floors, Prussian navy velvet, olive-rattan lounges, and private highway balconies.",
+        "images": [
+          {
+            "id": "gal-suite-olive",
+            "src": "/images/rooms/suite-olive-wide.webp",
+            "alt": "Spacious room featuring fluted ivory panelling, deep olive velvet sofa and bench, king bed, and balcony doorway",
+            "caption": "Executive Olive Lounge & King Suite",
+            "locationTag": "Executive Wing",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-suite-navy-day",
+            "src": "/images/rooms/room-navy-suite-day.webp",
+            "alt": "Sunlit Junior Suite displaying king bed, Prussian velvet bench, cognac study chair, and dusty-rose refreshment credenza",
+            "caption": "Junior Suite · Daylight Lounge View",
+            "locationTag": "Junior Suite",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-suite-navy-eve",
+            "src": "/images/rooms/room-navy-suite-evening.webp",
+            "alt": "Evening architectural cove lighting inside the Junior Suite at Sarovar Elite",
+            "caption": "Junior Suite · Warm Evening Cove Lighting",
+            "locationTag": "Junior Suite",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-rattan-olive",
+            "src": "/images/rooms/room-rattan-olive-corner.webp",
+            "alt": "Cane-woven olive sofa, round marble coffee table, and leather-trimmed headboard beside floral wall mural",
+            "caption": "Botanical Wallpaper & Cane-Olive Lounge",
+            "locationTag": "Executive Suite",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-navy-king",
+            "src": "/images/rooms/room-navy-king-day.webp",
+            "alt": "Elite room with warm bronze walnut wall panels, king bed, and Prussian navy bench",
+            "caption": "Elite King Bedroom · Walnut & Navy",
+            "locationTag": "Elite Room",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-balcony",
+            "src": "/images/rooms/room-private-balcony.webp",
+            "alt": "Private teak-deck balcony with black woven armchairs overlooking NH 48 Grid flyover",
+            "caption": "Private Balcony Overlooking NH 48",
+            "locationTag": "Executive Balcony",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-bath-shower",
+            "src": "/images/lobby/washroom-rain-shower.webp",
+            "alt": "Glass walk-in rain shower with travertine marble walls, walnut slatted ceiling, and round backlit mirror",
+            "caption": "Walk-In Rain Shower & Travertine Bath",
+            "locationTag": "En-Suite Bath",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-bath-portrait",
+            "src": "/images/lobby/washroom-marble-portrait.webp",
+            "alt": "Marble-veined bathroom corner with LED circular vanity mirror and wooden ceiling slats",
+            "caption": "Slatted Walnut Bath & LED Vanity",
+            "locationTag": "En-Suite Bath",
+            "orientation": "portrait"
+          }
+        ]
+      },
+      {
+        "id": "banquet-events",
+        "name": "Banquet Halls",
+        "description": "3 distinct event spaces accommodating 50, 100, and 300 guests for weddings, galas, and conferences.",
+        "images": [
+          {
+            "id": "gal-stage",
+            "src": "/images/banquet/banquet-wedding-stage.webp",
+            "alt": "Grand banquet wedding stage with draped backdrop, floral garland, Edison bulbs, twin gold throne chairs, and crimson carpet",
+            "caption": "Grand Sarovar Ballroom · Wedding Stage",
+            "locationTag": "300 Pax Hall",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-round-tables",
+            "src": "/images/banquet/banquet-round-tables.webp",
+            "alt": "Intimate round-table banquet seating with champagne skirts, white draped chairs, and glowing brass sconce",
+            "caption": "Round-Table Reception & Sconce Detail",
+            "locationTag": "100 & 50 Pax Halls",
+            "orientation": "landscape"
+          }
+        ]
+      },
+      {
+        "id": "culinary-mocktails",
+        "name": "Pure-Veg Dining & Mocktail Counter",
+        "description": "Crafted vegetarian specialties, live wok fire, signature paneer curries, and refreshing handcrafted mocktails.",
+        "images": [
+          {
+            "id": "gal-spread",
+            "src": "/images/dining/dining-signature-spread.webp",
+            "alt": "Abundant pure-vegetarian feast featuring paneer curry, tandoori naan, crispy starters, baked cheese rice, pasta, and mocktails",
+            "caption": "The Chef's Pure-Veg Signature Spread",
+            "locationTag": "Dining Room",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-dining-hall",
+            "src": "/images/dining/dining-hall-interiors.webp",
+            "alt": "Fine-dining restaurant room with cognac saddle leather chairs, dark veined marble tables, and suspended ceiling greenery",
+            "caption": "Dining Hall · Cognac Leather & Marble",
+            "locationTag": "Restaurant",
+            "orientation": "portrait"
+          },
+          {
+            "id": "gal-mocktail-counter",
+            "src": "/images/dining/dining-mocktail-counter.webp",
+            "alt": "Backlit brass MOCKTAIL COUNTER signage above ribbed warm oak bar and hanging botanical ferns",
+            "caption": "Signature Mocktail Counter",
+            "locationTag": "Beverage Bar",
+            "orientation": "portrait"
+          },
+          {
+            "id": "gal-wok-flame",
+            "src": "/images/dining/dining-wok-flame.webp",
+            "alt": "Dramatic wok flame leaping above pan inside Sarovar Elite restaurant kitchen",
+            "caption": "Fresh Wok Craft · Cooked to Order",
+            "locationTag": "Live Kitchen",
+            "orientation": "portrait"
+          },
+          {
+            "id": "gal-paneer-sig",
+            "src": "/images/dining/dish-paneer-signature.webp",
+            "alt": "Creamy rich makhani gravy garnished with diamond-cut paneer, cucumber ribbons, and carved beetroot rose",
+            "caption": "Special Sarovar Elite Paneer Presentation",
+            "locationTag": "Main Course",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-tikka",
+            "src": "/images/dining/dish-paneer-tikka-platter.webp",
+            "alt": "Char-grilled paneer tikka served with fresh mint chutney and spiced masala slaw",
+            "caption": "Charred Tandoori Paneer Tikka",
+            "locationTag": "Starters",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-mocktail-blue",
+            "src": "/images/dining/mocktail-blue-citrus.webp",
+            "alt": "Chilled layered blue citrus mocktail topped with fresh lime garnish",
+            "caption": "Signature Blue Citrus Mocktail",
+            "locationTag": "Mocktail Bar",
+            "orientation": "landscape"
+          },
+          {
+            "id": "gal-mocktail-berry",
+            "src": "/images/dining/mocktail-berry-coupe.webp",
+            "alt": "Ruby-red berry coupe mocktail with fresh lime garnish on dark bar mat",
+            "caption": "Ruby Berry Coupe",
+            "locationTag": "Mocktail Bar",
+            "orientation": "landscape"
+          }
+        ]
+      }
+    ]
+  }
+]

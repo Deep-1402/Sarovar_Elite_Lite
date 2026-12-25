@@ -1,0 +1,412 @@
+{
+  "seo": {
+    "siteTitleTemplate": "%s | Sarovar Elite, Navsari",
+    "defaultTitle": "Sarovar Elite | Stay · Dine · Celebrate — NH 48, Navsari",
+    "defaultDescription": "Sarovar Elite on NH 48, Grid Rd, Kabilpore, Navsari — 26 contemporary rooms across Deluxe, Elite, Executive & Junior Suite, 3 celebration halls (300/100/50 capacity), and 100% pure-vegetarian dining rooted since 1989.",
+    "keywords": [
+      "Sarovar Elite Navsari",
+      "hotel NH 48 Navsari",
+      "Sarovar Kathiyawadi Restaurant",
+      "pure veg restaurant Navsari",
+      "banquet hall Navsari",
+      "Kabilpore hotel Gujarat"
+    ],
+    "home": {
+      "title": "Sarovar Elite | Stay, Dine & Celebrate in Navsari",
+      "description": "Experience sunlit travertine hospitality along NH 48 in Navsari: 26 refined rooms, 3 banquet halls for 50 to 300 guests, and a 240-dish pure-vegetarian restaurant rooted since 1989."
+    },
+    "about": {
+      "title": "Our Heritage Since 1989",
+      "description": "From Navsari's trusted 1989 pure-vegetarian kitchen to today's architectural highway retreat with 26 rooms and 3 banquet venues."
+    },
+    "rooms": {
+      "title": "26 Rooms & Suites",
+      "description": "Explore 26 air-conditioned guest rooms in Navsari across Deluxe, Elite, Executive Balcony, and Junior Suite categories."
+    },
+    "halls": {
+      "title": "Banquet & Event Halls",
+      "description": "Host weddings, receptions, corporate summits, and intimate milestones in 3 dedicated Navsari halls for 300, 100, and 50 guests."
+    },
+    "dining": {
+      "title": "Pure-Veg Dining & Mocktail Bar",
+      "description": "Browse all 240 100% pure-vegetarian dishes across 13 categories — from authentic Kathiyawadi & Paneer classics to Dosas, Chinese, Pizza & our Mocktail Counter."
+    },
+    "gallery": {
+      "title": "Architectural Gallery",
+      "description": "Step inside Sarovar Elite's sunlit atrium, brass wave chandelier, olive and navy suites, banquet stages, and pure-vegetarian kitchen."
+    },
+    "testimonials": {
+      "title": "Guest Voices & Standards",
+      "description": "Discover what defines the Sarovar Elite experience across stays, celebrations, and dining on NH 48, Navsari."
+    },
+    "contact": {
+      "title": "Visit & Contact",
+      "description": "Find Sarovar Elite at Kathiyawadi Restaurant, NH 48, Grid Rd, Kabilpore, Navsari. Direct phone, WhatsApp, and live interactive map."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Privacy notice for Sarovar Elite, Navsari — static showcase website with zero user tracking or payment storage."
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "description": "Property booking, check-in, dining, and banquet event terms for Sarovar Elite, Navsari."
+    }
+  },
+  "home": {
+    "hero": {
+      "sectionLabel": { "index": "01", "label": "ESTD 1989 · NH 48, Navsari" },
+      "headlineLines": ["Stay.", "Dine.", "Celebrate."],
+      "accentLine": "Celebrate.",
+      "subtitle": "An architectural hospitality landmark on NH 48 Grid Road — 26 serene travertine rooms, 3 celebration halls up to 300 guests, and a 240-dish pure-vegetarian kitchen forged over three decades.",
+      "primaryImage": "/images/lobby/exterior-facade-day.webp",
+      "primaryImageAlt": "Sarovar Elite daylight exterior facade on NH 48, Navsari with ESTD 1989 and pure-veg signage",
+      "secondaryImage": "/images/lobby/lobby-reception-chandelier.webp",
+      "secondaryImageAlt": "Sarovar Elite sculpted brass wave chandelier above flamed amber marble reception wall",
+      "primaryCtaText": "Enquire on WhatsApp",
+      "primaryCtaMessage": "Hello Sarovar Elite! I would like to enquire about stays, dining, or banquet dates.",
+      "secondaryCtaText": "Explore 26 Rooms",
+      "secondaryCtaHref": "/rooms",
+      "metrics": [
+        { "value": "26", "label": "Designer Rooms" },
+        { "value": "3", "label": "Banquet Halls (50–300)" },
+        { "value": "1989", "label": "Pure-Veg Heritage" }
+      ]
+    },
+    "heritage": {
+      "sectionLabel": { "index": "02", "label": "Heritage & Craft" },
+      "heading": "Three Decades of Honest Navsari Hospitality",
+      "paragraphs": [
+        "Rooted in the culinary trust built since 1989 at our famed NH 48 Kathiyawadi kitchen, Sarovar Elite expands a beloved highway stop into a quiet modern sanctuary.",
+        "Behind a fluted terracotta facade and double-height atrium sits an architectural world of honed limestone floors, Midnight Prussian velvet lounges, cognac leather dining chairs, and attentive service."
+      ],
+      "image": "/images/lobby/lobby-entrance-planters.webp",
+      "imageAlt": "Sunlit atrium entrance with hand-textured ceramic planters overlooking NH 48",
+      "badgeYear": "1989",
+      "badgeCaption": "Years of Pure-Veg Trust",
+      "linkText": "Discover Our Story",
+      "linkUrl": "/about"
+    },
+    "showcase": {
+      "sectionLabel": { "index": "03", "label": "Architectural Spaces" },
+      "heading": "Inside Sarovar Elite",
+      "subtitle": "Hover or glide through every wing of the property — from the glowing brass lobby to private balconies and open-flame kitchens.",
+      "exploreLabel": "Explore",
+      "bays": [
+        {
+          "id": "bay-atrium",
+          "index": "01",
+          "category": "Arrival",
+          "title": "The Wave Atrium",
+          "subtitle": "Flamed amber marble reception under a sculptural brass chandelier.",
+          "href": "/gallery",
+          "image": "/images/lobby/lobby-reception-chandelier.webp",
+          "imageAlt": "Backlit amber marble reception and brass wave chandelier"
+        },
+        {
+          "id": "bay-suites",
+          "index": "02",
+          "category": "26 Rooms",
+          "title": "Prussian & Olive Suites",
+          "subtitle": "Velvet lounges, teak balconies overlooking NH 48, and rain showers.",
+          "href": "/rooms",
+          "image": "/images/rooms/suite-olive-wide.webp",
+          "imageAlt": "Executive suite with deep olive velvet sofa and king bed"
+        },
+        {
+          "id": "bay-halls",
+          "index": "03",
+          "category": "Celebrations",
+          "title": "3 Banquet Halls",
+          "subtitle": "Versatile 300, 100, and 50 capacity venues with floral stage readiness.",
+          "href": "/halls",
+          "image": "/images/banquet/banquet-wedding-stage.webp",
+          "imageAlt": "Grand Sarovar Ballroom stage with floral swag and gold throne chairs"
+        },
+        {
+          "id": "bay-dining",
+          "index": "04",
+          "category": "100% Pure Veg",
+          "title": "240 Culinary Dishes",
+          "subtitle": "Kathiyawadi heritage, tandoori starters, dosas, Chinese & wood-fire craft.",
+          "href": "/dining",
+          "image": "/images/dining/dining-wok-flame.webp",
+          "imageAlt": "High-flame wok cooking inside Sarovar Elite kitchen"
+        },
+        {
+          "id": "bay-mocktails",
+          "index": "05",
+          "category": "Refreshments",
+          "title": "The Mocktail Counter",
+          "subtitle": "Ribbed oak bar crafting vibrant signature coolers & evening pairings.",
+          "href": "/dining",
+          "image": "/images/dining/dining-mocktail-counter.webp",
+          "imageAlt": "Backlit brass Mocktail Counter sign above oak bar"
+        }
+      ]
+    },
+    "rooms": {
+      "sectionLabel": { "index": "04", "label": "26 Rooms & Suites" },
+      "heading": "Quiet Architectural Rest",
+      "subtitle": "Four distinct categories crafted in travertine, walnut, Prussian velvet, and botanical olive.",
+      "linkText": "Compare All 4 Categories",
+      "viewDetailsText": "Inspect Room",
+      "bookText": "Enquire"
+    },
+    "halls": {
+      "sectionLabel": { "index": "05", "label": "Banquet & Events" },
+      "heading": "Three Venues. Every Scale.",
+      "subtitle": "From 50-guest intimate family ceremonies to 300-guest grand receptions — complete with in-house pure-veg catering and guest rooms upstairs.",
+      "linkText": "View All 3 Halls",
+      "enquireText": "Check Dates",
+      "capacityPrefix": "Capacity"
+    },
+    "dining": {
+      "sectionLabel": { "index": "06", "label": "100% Pure Vegetarian" },
+      "heading": "Kathiyawadi Roots to Modern Plates",
+      "description": "240 pure-vegetarian dishes spanning authentic Kathiyawadi thalis & rotlas, slow-simmered paneer specials, sizzling Chinese woks, crispy dosas, and our dedicated Mocktail Counter.",
+      "linkText": "Browse Full 240-Dish Menu",
+      "dishBadgeText": "Pure Veg"
+    },
+    "gallery": {
+      "sectionLabel": { "index": "07", "label": "3D Perspective Tour" },
+      "heading": "Every Corner Photographed",
+      "subtitle": "Swipe through our 3D perspective showcase of rooms, atrium, dining tables, and banquet halls.",
+      "linkText": "Open 3D Gallery"
+    },
+    "testimonials": {
+      "sectionLabel": { "index": "08", "label": "Hospitality Standards" },
+      "heading": "Built Around Every Guest",
+      "subtitle": "Three promises guiding every room stay, banquet ceremony, and family meal on NH 48.",
+      "badgeText": "on Google",
+      "linkText": "Guest Voices & Standards",
+      "googlePlaceholderTag": "Google Reviews Integration Ready"
+    },
+    "location": {
+      "sectionLabel": { "index": "09", "label": "Arrive Effortlessly" },
+      "heading": "NH 48, Grid Road, Navsari",
+      "whatsappButtonText": "Get Directions via WhatsApp",
+      "whatsappMessage": "Hello Sarovar Elite! Please share live Google Maps pin or parking directions.",
+      "viewMapText": "Contact & Details",
+      "directionsText": "Open in Google Maps",
+      "mapLoadingText": "Loading interactive Navsari map…"
+    }
+  },
+  "about": {
+    "eyebrow": "ESTD 1989 · Kabilpore, Navsari",
+    "heading": "Our Story & Architecture",
+    "subtitle": "How a beloved 1989 NH 48 pure-vegetarian dining name evolved into a modern 26-room hotel and 3-hall celebration destination.",
+    "storyEyebrow": "Rooted in Navsari Since 1989",
+    "storyHeading": "Honest Pure-Vegetarian Craft Meets Contemporary Architecture",
+    "storyParagraphs": [
+      "Long before travellers stepped beneath our brass wave chandelier, Sarovar's kitchen on NH 48 had earned a loyal following across South Gujarat for honest spices, crisp rotlas, and unhurried Kathiyawadi hospitality.",
+      "Sarovar Elite brings that heritage into a thoughtfully built multi-wing hotel at Grid Road, Kabilpore — pairing 26 air-conditioned Deluxe, Elite, Executive, and Junior Suite accommodations with 3 dedicated event halls for 50, 100, and 300 guests.",
+      "Every material inside — from sunlit limestone floors and walnut panelling to Midnight Prussian lounge upholstery and a 100% pure-vegetarian kitchen — is curated so families, wedding guests, and highway executives feel effortlessly cared for."
+    ],
+    "storyImage": "/images/lobby/lobby-atrium-lounge.webp",
+    "storyImageAlt": "Sarovar Elite double-height atrium lounge with curved navy and cream sofas",
+    "valuesEyebrow": "What Defines Us",
+    "valuesHeading": "Four Pillars of Sarovar Elite",
+    "values": [
+      {
+        "icon": "leaf",
+        "title": "100% Pure Vegetarian",
+        "description": "Strict pure-vegetarian preparation across our main dining room, room service, and every 300-person banquet feast."
+      },
+      {
+        "icon": "building",
+        "title": "Thoughtful Material Craft",
+        "description": "Travertine stone floors, blackout acoustic drapery, walk-in rain showers, and private NH 48 balconies across 26 rooms."
+      },
+      {
+        "icon": "sparkles",
+        "title": "Three-Hall Versatility",
+        "description": "Seamlessly host 50, 100, or 300 guests under one roof with rooms upstairs and direct highway parking."
+      },
+      {
+        "icon": "heart",
+        "title": "Since 1989 Warmth",
+        "description": "Over three decades of welcoming Navsari families, celebratory processions, and business travellers like our own."
+      }
+    ],
+    "spacesEyebrow": "Stay · Dine · Celebrate",
+    "spacesHeading": "One Highway Address, Every Occasion Covered",
+    "spacesParagraphs": [
+      "Wedding families often struggle to coordinate distant hotel rooms, outside caterers, and cramped parking. At Sarovar Elite, everything connects seamlessly through private elevator lobbies.",
+      "Guests stay comfortably across 26 quiet suites, gather in our cognac-and-marble dining hall or Mocktail Counter, and celebrate milestones inside our 300, 100, or 50 capacity halls — all steps from NH 48 Grid Bridge."
+    ],
+    "spacesImage": "/images/banquet/banquet-round-tables.webp",
+    "spacesImageAlt": "Sarovar Elite banquet hall round-table seating with champagne skirts and warm brass sconce",
+    "timelineEyebrow": "The Journey",
+    "timelineHeading": "Milestones Since 1989",
+    "milestones": [
+      {
+        "year": "1989",
+        "title": "Kathiyawadi Culinary Roots",
+        "description": "Our family kitchen began serving honest, pure-vegetarian Gujarati & Kathiyawadi meals along the Navsari highway corridor."
+      },
+      {
+        "year": "Craft",
+        "title": "Expansion of Our Kitchen",
+        "description": "Grew into a comprehensive 240-dish pure-vegetarian destination uniting North Indian gravies, dosas, Chinese woks, and fresh breads."
+      },
+      {
+        "year": "Today",
+        "title": "Sarovar Elite — Stay · Dine · Celebrate",
+        "description": "Unveiled 26 contemporary rooms, 3 multi-capacity banquet halls (50 / 100 / 300), and our architectural atrium & Mocktail Counter."
+      }
+    ],
+    "ctaHeading": "Plan Your Stay or Event",
+    "ctaDescription": "Whether booking one quiet room for tonight or reserving all 26 rooms and our 300-guest ballroom, our team responds directly.",
+    "ctaWhatsappText": "Enquire on WhatsApp",
+    "ctaWhatsappMessage": "Hello Sarovar Elite! I'd like to discuss rooms or an upcoming banquet event.",
+    "ctaBrowseText": "Browse 26 Rooms",
+    "ctaBrowseHref": "/rooms"
+  },
+  "roomsPage": {
+    "eyebrow": "26 Rooms · Four Categories",
+    "heading": "Rooms & Suites",
+    "subtitle": "From streamlined Deluxe stays to private-balcony Executive rooms and spacious Junior Suites — click any room for its full multi-angle carousel.",
+    "filterAllLabel": "All 26 Rooms",
+    "viewDetailsText": "Explore Room",
+    "bookText": "Enquire",
+    "modalBookText": "Enquire About This Room via WhatsApp",
+    "amenitiesHeading": "Room Highlights & Amenities",
+    "checkInOutLabel": "Check-in & Check-out"
+  },
+  "hallsPage": {
+    "eyebrow": "Three Event Venues · 50 to 300 Guests",
+    "heading": "Banquet & Celebration Halls",
+    "subtitle": "Host weddings, ring ceremonies, sangeet nights, and corporate conferences right on NH 48 — backed by pure-vegetarian in-house catering and 26 guest rooms upstairs.",
+    "seatingHeading": "Seating & Layout Capacities",
+    "amenitiesHeading": "Venue Specifications",
+    "idealForHeading": "Ideal Occasions",
+    "enquireButtonText": "Check Dates via WhatsApp",
+    "cateringHeading": "In-House Pure-Veg Catering & Guest Stays",
+    "viewDetailsText": "Inspect Hall Gallery"
+  },
+  "diningPage": {
+    "eyebrow": "ESTD 1989 · 100% Pure Vegetarian",
+    "heading": "Dining & Mocktail Counter",
+    "subtitle": "Explore all 240 pure-vegetarian dishes across 13 distinct categories — crafted fresh from authentic Kathiyawadi recipes to wood-baked pasta and tandoori platters.",
+    "spotlightHeading": "Chef's Visual Spotlight",
+    "searchPlaceholder": "Search 240 dishes (e.g. Undhiyu, Kaju, Paneer, Rotla, Jini Dosa…)",
+    "allSubcategoriesLabel": "All Sections",
+    "emptySearchTitle": "No dishes matched your search.",
+    "emptySearchResetText": "Clear Search & Show All",
+    "dishCountLabel": "dishes",
+    "orderWhatsappText": "Enquire / Pre-Order on WhatsApp",
+    "orderWhatsappTemplate": "Hello Sarovar Elite! I'd like to enquire about dining / table reservation (interested in: {{DISH}})."
+  },
+  "galleryPage": {
+    "eyebrow": "Interactive 3D Perspective Tour",
+    "heading": "The Visual Gallery",
+    "subtitle": "Explore every wing via our 3D perspective slider — switch wings below or click any image for fullscreen cinema view.",
+    "emptyText": "No photography available in this wing yet.",
+    "lightboxHint": "Swipe or use arrow keys to navigate"
+  },
+  "testimonialsPage": {
+    "eyebrow": "Guest Promises & Reviews",
+    "heading": "Guest Voices & Standards",
+    "subtitle": "While live Google review synchronization is being finalized, discover the architectural and hospitality commitments that define every visit to Sarovar Elite.",
+    "ratingSuffix": "on Google",
+    "awaitingReviewsTitle": "Verified Google Reviews Connecting Soon",
+    "awaitingReviewsBody": "We are linking Sarovar Elite's verified Google Business profile directly to this page. Have you already stayed, dined, or celebrated with us on NH 48?",
+    "leaveReviewText": "Review Us on Google",
+    "whatsappFeedbackText": "Share Guest Feedback on WhatsApp",
+    "whatsappFeedbackMessage": "Hello Sarovar Elite! I'd like to share my experience about my recent visit.",
+    "pillarsHeading": "Our Hospitality Commitments",
+    "sortHighestLabel": "Highest Rated",
+    "sortNewestLabel": "Most Recent",
+    "sampleNoticeLabel": "Guest Experience",
+    "attributionText": "Verified guest reviews display here automatically once populated in data/testimonials.json."
+  },
+  "contactPage": {
+    "eyebrow": "NH 48, Grid Rd · Navsari",
+    "heading": "Visit & Connect",
+    "subtitle": "Direct front-desk booking, banquet walkthrough requests, dining enquiries, and turn-by-turn directions off National Highway 48.",
+    "addressLabel": "Property Address",
+    "phoneLabel": "Phone & WhatsApp Desk",
+    "hoursLabel": "Reception & Check-In",
+    "hoursValue": "24-Hour Front Desk",
+    "parkingLabel": "Parking Access",
+    "whatsappButtonText": "Chat Directly on WhatsApp",
+    "whatsappMessage": "Hello Sarovar Elite! I have an enquiry and would like to speak with your team.",
+    "formHeading": "Send an Enquiry",
+    "formNameLabel": "Full Name",
+    "formNamePlaceholder": "Your full name",
+    "formEmailLabel": "Email Address",
+    "formEmailPlaceholder": "you@example.com",
+    "formPhoneLabel": "Mobile Number (Optional)",
+    "formPhonePlaceholder": "+91 98XXX XXXXX",
+    "formTopicLabel": "Enquiry Type",
+    "formTopics": [
+      "Room Reservation (26 Rooms)",
+      "Banquet Hall Booking (300 / 100 / 50 Pax)",
+      "Pure-Veg Restaurant / Table Reservation",
+      "Group Stay & Corporate Enquiry"
+    ],
+    "formMessageLabel": "Message",
+    "formMessagePlaceholder": "Share preferred dates, guest count, or questions…",
+    "formSubmitText": "Prepare Enquiry on WhatsApp",
+    "formUnavailableText": "WhatsApp enquiry is currently toggled off — please call our front desk directly.",
+    "formSuccessTitle": "Enquiry Ready",
+    "formSuccessBody": "WhatsApp has been launched with your formatted enquiry details. Our Navsari desk will reply shortly.",
+    "formSuccessReset": "Prepare Another Enquiry",
+    "formValidation": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageRequired": "Please write a brief message or date preference."
+    },
+    "mapHeading": "Location Map",
+    "directionsText": "Open Turn-by-Turn in Google Maps"
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "privacyUpdated": "Last updated: December 2026",
+    "privacySections": [
+      {
+        "heading": "1. Static Website Architecture",
+        "body": "This website for Sarovar Elite, Navsari operates purely as a static informational site. No user accounts, payment card numbers, or backend database records are collected or stored on this domain."
+      },
+      {
+        "heading": "2. WhatsApp & Phone Enquiries",
+        "body": "When you choose to initiate a call or pre-filled WhatsApp enquiry, your browser launches WhatsApp or your native phone dialer directly with our official desk number so you remain in full control of what you send."
+      },
+      {
+        "heading": "3. Embedded Map Services",
+        "body": "Interactive maps load tile imagery from Esri ArcGIS Canvas and link to Google Maps solely to display our location on NH 48, Grid Rd, Kabilpore, Navsari."
+      }
+    ],
+    "termsTitle": "Terms & Conditions",
+    "termsUpdated": "Last updated: December 2026",
+    "termsSections": [
+      {
+        "heading": "1. Room Bookings & Check-In",
+        "body": "All reservations across our 26 rooms (Deluxe, Elite, Executive, and Junior Suite) are confirmed directly by our front desk. Valid government photo identification is required for all adult guests at check-in in accordance with Gujarat hospitality regulations."
+      },
+      {
+        "heading": "2. Pure-Vegetarian Policy",
+        "body": "Sarovar Elite operates a 100% pure-vegetarian kitchen across restaurant dining, in-room dining, and banquet catering."
+      },
+      {
+        "heading": "3. Banquet Halls & Menu Pricing",
+        "body": "Banquet capacities (300, 100, and 50 guests) depend on selected seating arrangements. Displayed dining prices are subject to applicable taxes and seasonal availability."
+      }
+    ]
+  },
+  "notFound": {
+    "code": "404",
+    "heading": "Wing Not Found",
+    "description": "The page you requested could not be located on this property map.",
+    "homeButtonText": "Return to Lobby (Home)"
+  },
+  "ui": {
+    "cursorDragLabel": "DRAG",
+    "cursorViewLabel": "VIEW",
+    "whatsappPickerDefaultTitle": "Choose WhatsApp Desk",
+    "whatsappPickerSubtitle": "Select a contact line below to start your conversation with Sarovar Elite:",
+    "whatsappPriorityBadge": "Primary",
+    "whatsappMessagePrefix": "Prepared message:"
+  }
+}

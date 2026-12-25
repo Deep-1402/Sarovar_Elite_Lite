@@ -1,0 +1,124 @@
+{
+  "summaryLabel": "3 Dedicated Celebration & Conference Halls",
+  "cateringNote": "100% Pure-Vegetarian in-house culinary & bespoke decor packages available across all 3 venues, backed by 26 guest rooms upstairs and spacious NH 48 front parking.",
+  "halls": [
+    {
+      "id": "grand-sarovar-ballroom",
+      "name": "The Grand Sarovar Ballroom",
+      "capacity": 300,
+      "capacityLabel": "Up to 300 Guests",
+      "areaSqFt": null,
+      "priceStarting": null,
+      "priceUnit": "per event",
+      "priceFallbackText": "Custom Event Quote",
+      "badge": "Flagship Venue · 300 Pax",
+      "tagline": "Grand celebrations beneath sculptural coves & floral stage archways",
+      "description": "Our largest pillar-conscious celebration hall engineered for Navsari weddings, sangeet nights, grand receptions, and corporate summits. Features warm recessed ceiling illumination, stage presentation support, ceiling-mounted projector capability, and seamless access to our in-house vegetarian banquet kitchen.",
+      "idealFor": [
+        "Wedding Receptions",
+        "Sangeet & Garba Evenings",
+        "Engagement Ceremonies",
+        "Corporate Conferences",
+        "Grand Anniversary Galas"
+      ],
+      "seatingLayouts": [
+        { "style": "Floating Reception", "capacity": 300 },
+        { "style": "Theatre Seating", "capacity": 280 },
+        { "style": "Round-Table Banquet", "capacity": 220 }
+      ],
+      "amenities": [
+        "Central Air Conditioning",
+        "Stage & Floral Backdrop Ready",
+        "Ceiling Projector & Screen Support",
+        "Dedicated Buffet & Dining Flow",
+        "100% Pure-Veg Custom Catering",
+        "On-Site Highway Parking"
+      ],
+      "images": [
+        "/images/banquet/banquet-wedding-stage.webp",
+        "/images/banquet/banquet-round-tables.webp",
+        "/images/dining/dining-signature-spread.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! I would like to check dates and packages for The Grand Sarovar Ballroom (300 capacity)."
+    },
+    {
+      "id": "elite-sapphire-hall",
+      "name": "The Elite Sapphire Hall",
+      "capacity": 100,
+      "capacityLabel": "Up to 100 Guests",
+      "areaSqFt": null,
+      "priceStarting": null,
+      "priceUnit": "per event",
+      "priceFallbackText": "Custom Event Quote",
+      "badge": "Mid-Scale Celebrations · 100 Pax",
+      "tagline": "Warm travertine panelling & champagne brass intimacy",
+      "description": "Tailored for milestone family functions, engagement luncheons, baby showers, and regional business seminars. Dressed with warm fluted stone panels, glowing brass sconces, and round-table banquet styling that feels both refined and deeply welcoming.",
+      "idealFor": [
+        "Ring & Engagement Ceremonies",
+        "Milestone Birthdays",
+        "Baby Showers & Naming Functions",
+        "Executive Seminars & Launches",
+        "Family Dinner Banquets"
+      ],
+      "seatingLayouts": [
+        { "style": "Floating Gathering", "capacity": 100 },
+        { "style": "Theatre Seating", "capacity": 95 },
+        { "style": "Cluster / Round Table", "capacity": 72 }
+      ],
+      "amenities": [
+        "Climate-Controlled Comfort",
+        "Designer Brass Wall Sconces",
+        "Flexible Round-Table & Theatre Layouts",
+        "Audio / Mic Presentation Support",
+        "Custom Pure-Veg Menu & Mocktails",
+        "Direct Lift & Lobby Access"
+      ],
+      "images": [
+        "/images/banquet/banquet-round-tables.webp",
+        "/images/banquet/banquet-wedding-stage.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! I'd like to enquire about The Elite Sapphire Hall (100 capacity) for an upcoming event."
+    },
+    {
+      "id": "heritage-crest-salon",
+      "name": "The Heritage Crest Salon",
+      "capacity": 50,
+      "capacityLabel": "Up to 50 Guests",
+      "areaSqFt": null,
+      "priceStarting": null,
+      "priceUnit": "per event",
+      "priceFallbackText": "Custom Event Quote",
+      "badge": "Boutique Gatherings · 50 Pax",
+      "tagline": "Private lounge elegance for intimate celebrations & board meetings",
+      "description": "An intimate enclosed setting crafted for family get-togethers, pre-wedding rituals, private anniversary dinners, and corporate boardroom briefings where attentive service and warm acoustics shine.",
+      "idealFor": [
+        "Intimate Birthday Dinners",
+        "Pre-Wedding Puja & Haldi",
+        "Board Meetings & Dealer Meets",
+        "Private Anniversary Toasts",
+        "Family Milestone Luncheons"
+      ],
+      "seatingLayouts": [
+        { "style": "Private Social Lounge", "capacity": 50 },
+        { "style": "U-Shape Boardroom", "capacity": 32 },
+        { "style": "Cluster Dining", "capacity": 40 }
+      ],
+      "amenities": [
+        "Private Acoustic Enclosure",
+        "Dedicated Hospitality Team",
+        "High-Speed Wi-Fi",
+        "Boardroom / Social Setup",
+        "Full Pure-Veg Kitchen & Mocktail Bar",
+        "Adjacent Guest Rooms Available"
+      ],
+      "images": [
+        "/images/banquet/banquet-round-tables.webp",
+        "/images/dining/dining-hall-interiors.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! I want to check availability for The Heritage Crest Salon (50 capacity)."
+    }
+  ]
+}

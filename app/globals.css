@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   SAROVAR ELITE — ALT-B LIGHTER ARCHITECTURAL MATERIAL SYSTEM
+   Sunlit Alabaster & Limestone · Midnight Prussian Velvet · Cognac Saddle ·
+   Champagne Brass · Botanical Pure-Veg Olive · Banquet Burgundy
+   ONE fixed unified visual system (ZERO dark/light switch).
+   ============================================================================ */
+
+@theme inline {
+  --font-display: var(--font-bodoni), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+:root {
+  /* Core Surfaces (Light & Sunlit Across Every Wing) */
+  --surface-alabaster: #FAF7F1;
+  --surface-limestone: #F3ECE0;
+  --surface-pearl: #FFFFFF;
+  --surface-champagne: #EFE6D5;
+  --surface-sage-tint: #F1F3E9;
+  --surface-warm-rose: #F6ECE6;
+
+  /* Core Brand & Material Accents */
+  --brand-prussian: #16283E;
+  --brand-prussian-soft: #223A57;
+  --accent-cognac: #9E4B28;
+  --accent-brass: #B08335;
+  --accent-brass-bright: #C69B4B;
+  --accent-olive: #4A5D23;
+  --accent-burgundy: #742434;
+
+  /* Ink Hierarchy */
+  --ink-primary: #151B24;
+  --ink-secondary: #373D46;
+  --ink-muted: #5E5A54;
+  --ink-on-dark: #FAF7F1;
+
+  /* Borders & Hairlines */
+  --border-subtle: #E4DAC9;
+  --border-warm: #CFC1AB;
+  --border-prussian: rgba(22, 40, 62, 0.16);
+
+  /* Per-Page Semantic Defaults (overridden gracefully per [data-page]) */
+  --page-bg: var(--surface-alabaster);
+  --page-bg-alt: var(--surface-limestone);
+  --page-accent: var(--brand-prussian);
+  --page-accent-soft: rgba(22, 40, 62, 0.08);
+  --page-highlight: var(--accent-brass);
+
+  /* Shadows & Elevation */
+  --shadow-card: 0 6px 28px -8px rgba(22, 40, 62, 0.08), 0 1px 4px rgba(22, 40, 62, 0.04);
+  --shadow-elevated: 0 16px 48px -12px rgba(22, 40, 62, 0.14);
+  --shadow-modal: 0 24px 72px -12px rgba(18, 28, 42, 0.28);
+
+  /* Timing */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 460ms;
+}
+
+/* ── Per-Page Mood Choreography (All Light, Distinct Character, Zero Switch) ── */
+[data-page="home"] {
+  --page-bg: #FAF7F1;
+  --page-bg-alt: #F3ECE0;
+  --page-accent: #16283E;
+  --page-highlight: #B08335;
+}
+
+[data-page="rooms"] {
+  --page-bg: #FAF7F1;
+  --page-bg-alt: #F2ECE1;
+  --page-accent: #16283E;
+  --page-highlight: #4A5D23;
+}
+
+[data-page="halls"] {
+  --page-bg: #F6F4EC;
+  --page-bg-alt: #EEF1E6;
+  --page-accent: #4A5D23;
+  --page-highlight: #742434;
+}
+
+[data-page="dining"] {
+  --page-bg: #FCF8F2;
+  --page-bg-alt: #F6ECE4;
+  --page-accent: #9E4B28;
+  --page-highlight: #4A5D23;
+}
+
+[data-page="gallery"] {
+  --page-bg: #FCFAF6;
+  --page-bg-alt: #F3EDE3;
+  --page-accent: #16283E;
+  --page-highlight: #B08335;
+}
+
+[data-page="about"] {
+  --page-bg: #F8F3EA;
+  --page-bg-alt: #EFE7D8;
+  --page-accent: #4A5D23;
+  --page-highlight: #9E4B28;
+}
+
+[data-page="testimonials"] {
+  --page-bg: #F8F4EC;
+  --page-bg-alt: #EFE6D5;
+  --page-accent: #16283E;
+  --page-highlight: #B08335;
+}
+
+[data-page="contact"] {
+  --page-bg: #FAF7F1;
+  --page-bg-alt: #EFE8DB;
+  --page-accent: #16283E;
+  --page-highlight: #9E4B28;
+}
+
+/* ── Global Reset & Base ─────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--surface-alabaster);
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-prussian);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--brand-prussian);
+  color: var(--surface-alabaster);
+}
+
+/* Custom thin architectural scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface-limestone);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-warm);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-prussian);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Reduced-motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hover-only interactions gated away from touch screens */
+@media (hover: hover) and (pointer: fine) {
+  .btn-prussian:hover {
+    background-color: var(--brand-prussian-soft) !important;
+  }
+  .btn-cognac:hover {
+    background-color: #833C1F !important;
+  }
+  .btn-outline-prussian:hover {
+    background-color: var(--brand-prussian) !important;
+    color: var(--surface-alabaster) !important;
+  }
+  .btn-outline-brass:hover {
+    background-color: rgba(176, 131, 53, 0.12) !important;
+  }
+}
+
+/* ── Leaflet Map Styling ─────────────────────────────────────────────────── */
+.leaflet-container {
+  background: var(--surface-limestone) !important;
+  font-family: var(--font-sans) !important;
+}
+.leaflet-popup-content-wrapper {
+  background: var(--surface-pearl) !important;
+  color: var(--ink-primary) !important;
+  border: 1px solid var(--border-warm) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: var(--shadow-elevated) !important;
+}
+.leaflet-popup-tip {
+  background: var(--surface-pearl) !important;
+}
+
+/* ── Bespoke Swiper Overrides (Zero Generic Blue!) ───────────────────────── */
+.sarovar-swiper .swiper-pagination-bullet {
+  background: var(--border-warm);
+  opacity: 0.75;
+  width: 7px;
+  height: 7px;
+  transition: all 240ms var(--ease-luxury);
+}
+.sarovar-swiper .swiper-pagination-bullet-active {
+  background: var(--brand-prussian);
+  opacity: 1;
+  width: 24px;
+  border-radius: 999px;
+}
+.sarovar-coverflow .swiper-slide {
+  transition: transform 380ms var(--ease-luxury), filter 380ms var(--ease-luxury), opacity 380ms var(--ease-luxury);
+}
+.sarovar-coverflow .swiper-slide:not(.swiper-slide-active) {
+  filter: saturate(0.82) brightness(0.95);
+  opacity: 0.78;
+}

@@ -1,0 +1,167 @@
+{
+  "totalRooms": 26,
+  "summaryLabel": "26 Thoughtfully Designed Guest Rooms",
+  "guestsLabel": "Guests",
+  "guestLabel": "Guest",
+  "bedsLabel": "Beds",
+  "bedLabel": "Bed",
+  "roomsUnitLabel": "Rooms",
+  "categories": [
+    {
+      "id": "Deluxe",
+      "title": "Deluxe Rooms",
+      "badgeText": "Deluxe · 10 Rooms",
+      "subtitle": "Sunlit travertine finishes, acoustic blackout drapery, and bespoke brass details for effortless transit or business stays."
+    },
+    {
+      "id": "Elite",
+      "title": "Elite Rooms",
+      "badgeText": "Elite · 8 Rooms",
+      "subtitle": "Generous proportions anchored by walnut wall panelling, Prussian velvet seating, and warm evening cove lighting."
+    },
+    {
+      "id": "Executive",
+      "title": "Executive Rooms",
+      "badgeText": "Executive · 5 Rooms",
+      "subtitle": "Private outdoor balconies facing the NH 48 skyline paired with rattan-and-olive or Prussian lounge corners."
+    },
+    {
+      "id": "Junior Suite",
+      "title": "Junior Suites",
+      "badgeText": "Junior Suite · 3 Rooms",
+      "subtitle": "Our signature architectural corner — separate velvet sitting lounge, credenza refreshment bar, dedicated work desk, and rain-shower bath."
+    }
+  ],
+  "rooms": [
+    {
+      "id": "deluxe",
+      "category": "Deluxe",
+      "name": "Deluxe Room",
+      "roomCount": 10,
+      "pricePerNight": null,
+      "priceUnit": "per night",
+      "priceFallbackText": "Enquire for Best Tariff",
+      "maxGuests": 2,
+      "beds": 1,
+      "bedType": "Queen Bed",
+      "sizeSqFt": null,
+      "tagline": "Warm architectural calm for solo travellers and couples",
+      "description": "Crafted with warm wood panelling, fluted wall textures, blackout curtains, and crisp travertine marble flooring. Equipped with high-speed Wi-Fi, intercom telephone, ample power points beside the headboard, and a walk-in rain shower.",
+      "amenities": [
+        "Air Conditioning",
+        "Queen-Size Bed",
+        "Walk-In Rain Shower",
+        "High-Speed Wi-Fi",
+        "Blackout Curtains",
+        "LED Smart TV",
+        "In-Room Telephone",
+        "Pure-Veg Room Dining"
+      ],
+      "images": [
+        "/images/rooms/suite-olive-bed-detail.webp",
+        "/images/rooms/room-navy-balcony-view.webp",
+        "/images/lobby/washroom-rain-shower.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! I'd like to enquire about availability and rates for the Deluxe Room."
+    },
+    {
+      "id": "elite",
+      "category": "Elite",
+      "name": "Elite Room",
+      "roomCount": 8,
+      "pricePerNight": null,
+      "priceUnit": "per night",
+      "priceFallbackText": "Enquire for Best Tariff",
+      "maxGuests": 3,
+      "beds": 1,
+      "bedType": "King Bed",
+      "sizeSqFt": null,
+      "tagline": "Tailored walnut warmth & Prussian velvet comfort",
+      "description": "Designed for longer stays and family visits, the Elite Room expands floor space around a plush king-size bed, sculpted Prussian navy bench, architectural cove lighting, and a sleek marble-veined bathroom with round backlit vanity mirror.",
+      "amenities": [
+        "Air Conditioning",
+        "King-Size Bed",
+        "Velvet Foot Bench",
+        "Warm Cove Lighting",
+        "Walk-In Rain Shower",
+        "Free Wi-Fi",
+        "Work Console",
+        "Pure-Veg Room Service"
+      ],
+      "images": [
+        "/images/rooms/room-navy-king-day.webp",
+        "/images/rooms/room-navy-king-evening.webp",
+        "/images/lobby/washroom-vanity-angle.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! Please share availability and tariff for the Elite Room."
+    },
+    {
+      "id": "executive",
+      "category": "Executive",
+      "name": "Executive Room",
+      "roomCount": 5,
+      "pricePerNight": null,
+      "priceUnit": "per night",
+      "priceFallbackText": "Enquire for Best Tariff",
+      "maxGuests": 3,
+      "beds": 1,
+      "bedType": "King Bed",
+      "sizeSqFt": null,
+      "tagline": "Private teak-floored balcony & botanical olive lounge",
+      "description": "Opening directly onto a private balcony fitted with woven deck chairs overlooking Navsari's Grid skyline, the Executive Room pairs olive-and-rattan lounge seating, botanical mural art, and spacious marble flooring for business and wedding guests.",
+      "amenities": [
+        "Private Balcony",
+        "Air Conditioning",
+        "King-Size Bed",
+        "Lounge Sofa & Coffee Table",
+        "Walk-In Rain Shower",
+        "High-Speed Wi-Fi",
+        "Wardrobe & Hairdryer",
+        "Pure-Veg Room Dining"
+      ],
+      "images": [
+        "/images/rooms/suite-olive-wide.webp",
+        "/images/rooms/room-rattan-olive-corner.webp",
+        "/images/rooms/room-private-balcony.webp",
+        "/images/rooms/suite-olive-lounge.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! I'm interested in booking the Executive Room with Balcony. Please share details."
+    },
+    {
+      "id": "junior-suite",
+      "category": "Junior Suite",
+      "name": "Junior Suite",
+      "roomCount": 3,
+      "pricePerNight": null,
+      "priceUnit": "per night",
+      "priceFallbackText": "Enquire for Best Tariff",
+      "maxGuests": 4,
+      "beds": 1,
+      "bedType": "King Bed + Lounge Sofa",
+      "sizeSqFt": null,
+      "tagline": "Flagship residential wing with separate living & study lounge",
+      "description": "Sarovar Elite's pinnacle accommodation features a distinct living alcove furnished with midnight Prussian loveseat & armchair, cognac leather study desk, dusty-rose refreshment credenza, and expansive evening cove lighting — built for VIP wedding families and executives.",
+      "amenities": [
+        "Separate Living Lounge",
+        "King Bed + Prussian Sofa",
+        "Cognac Work Desk",
+        "Refreshment Credenza",
+        "Glass Rain-Shower Bath",
+        "Hairdryer & Luxury Toiletries",
+        "High-Speed Wi-Fi",
+        "Priority Room Service"
+      ],
+      "images": [
+        "/images/rooms/room-navy-suite-day.webp",
+        "/images/rooms/room-navy-suite-evening.webp",
+        "/images/rooms/suite-navy-sitting-area.webp",
+        "/images/lobby/washroom-rain-shower.webp"
+      ],
+      "whatsappEnquiryEnabled": null,
+      "ctaMessage": "Hello Sarovar Elite! Please share availability and pricing for the Junior Suite."
+    }
+  ]
+}
